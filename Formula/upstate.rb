@@ -3,22 +3,22 @@ class Upstate < Formula
   homepage "https://upstate.cloud"
   on_macos do
     on_intel do
-      url "https://github.com/Upstate-run/cli-releases/releases/download/v0.2.84/upstate_0.2.84_darwin_amd64.tar.gz"
-      sha256 "b80ffe70dd5eee14481f324795b3e69cfb5c780657cfe3781d36e5f8caec3829"
+      url "https://github.com/Upstate-run/cli-releases/releases/download/v0.2.85/upstate_0.2.85_darwin_amd64.tar.gz"
+      sha256 "2ec3a290655bb83ef29aa7578aca5df5f0d19293230be3c250b2858e0b8e1d7b"
     end
     on_arm do
-      url "https://github.com/Upstate-run/cli-releases/releases/download/v0.2.84/upstate_0.2.84_darwin_arm64.tar.gz"
-      sha256 "27b3c137baf1cc9a4dfcc575146a5cd38558f5acc760455e1da7379b6753d795"
+      url "https://github.com/Upstate-run/cli-releases/releases/download/v0.2.85/upstate_0.2.85_darwin_arm64.tar.gz"
+      sha256 "5bfe7f52e90b7596da6b4083abd2450a9f5c984c8ad9ab3e05c9d3e3a5f09f33"
     end
   end
   on_linux do
     on_intel do
-      url "https://github.com/Upstate-run/cli-releases/releases/download/v0.2.84/upstate_0.2.84_linux_amd64.tar.gz"
-      sha256 "41b11a74aef665cff338543324459d74bf4ce44cc03ef44b91b349009b4b4fde"
+      url "https://github.com/Upstate-run/cli-releases/releases/download/v0.2.85/upstate_0.2.85_linux_amd64.tar.gz"
+      sha256 "0ad13977d550392c4ad932c26e449562fa8973ab2a7a5617314978dd245ef961"
     end
     on_arm do
-      url "https://github.com/Upstate-run/cli-releases/releases/download/v0.2.84/upstate_0.2.84_linux_arm64.tar.gz"
-      sha256 "5c95d1f6718119d799ee97e3ba133357b9757ece571e0f84995aab49dab32059"
+      url "https://github.com/Upstate-run/cli-releases/releases/download/v0.2.85/upstate_0.2.85_linux_arm64.tar.gz"
+      sha256 "d79a9c2a1d455c8212d291032953a335825f9bed16e966bff77a2dca6c32086a"
     end
   end
   def install
